@@ -1,96 +1,114 @@
-# WebLoom® — Digital Studio
+# WEBLOOM — Creative Web Studio
 
-A responsive, multi-page React starter for a premium website design, development and branding studio. The visual direction is minimal luxury editorial: deep black, emerald, soft silver, oversized typography, restrained layouts and cinematic motion.
+<p align="center">
+  <strong>WE DON'T JUST BUILD WEBSITES. WE BUILD DIGITAL EXPERIENCES.</strong>
+</p>
 
-## Included
+<p align="center">
+  A creative web design and development studio focused on crafting distinctive, immersive and thoughtfully designed digital experiences.
+</p>
 
-- React 18 + Vite
-- React Router pages: Home, About, Services, Portfolio, Contact
-- Reusable project detail route (`/work/:slug`)
-- Three.js emerald object with pointer response and GSAP scroll-linked rotation
-- GSAP + ScrollTrigger reveal, parallax and pinned horizontal portfolio section
-- Lenis smooth scrolling
-- Cinematic preloader / logo reveal
-- Magnetic CTA wrapper component
-- Custom cursor for fine-pointer devices
-- Responsive layouts and reduced-motion fallback
-- Contact form with validation and `mailto:` fallback
-- Editable sample project data
+<p align="center">
+  <a href="https://github.com/tanjolidutta04-eng/webloom-studio">GitHub Repository</a> •
+  <a href="https://www.instagram.com/webloom.14">Instagram</a>
+</p>
 
-## Requirements
+---
 
-- Node.js 18.18+ (Node 20 LTS recommended)
-- npm
+## About WEBLOOM
 
-## Install and run
+WEBLOOM is a creative web design studio founded by two individuals passionate about design, technology and digital experiences.
+
+We combine visual storytelling, thoughtful interaction and modern web technologies to create websites that help brands establish a distinctive digital presence.
+
+Our approach brings together:
+
+- Creative direction and visual identity
+- Modern UI/UX design
+- Responsive website development
+- Interactive experiences and animations
+- Brand-focused digital storytelling
+
+## Founders
+
+| Founder | Role |
+|---|---|
+| Tanjoli Dutta | Co-Founder · Design |
+| Sagnik Mukherjee | Co-Founder · Development |
+
+## Selected Projects
+
+### 01. AURELIA — Fine Dining
+A premium fine-dining website concept.
+
+[Explore AURELIA](https://aurelia.webloomstudio.workers.dev/)
+
+### 02. NOIR & CRUMB — Dessert
+A visually rich digital experience for a chocolate and dessert brand.
+
+[Explore NOIR & CRUMB](https://noircrumb.webloomstudio.workers.dev/)
+
+### 03. RESHAYA — Fashion
+A fashion website concept inspired by Bengali heritage and couture.
+
+[Explore RESHAYA](https://reshayacouture.webloomstudio.workers.dev/)
+
+### 04. ECLIPSE — Perfume
+An immersive luxury fragrance website concept.
+
+[Explore ECLIPSE](https://eclipse.webloomstudio.workers.dev/)
+
+---
+
+## Technology Stack
+
+- React
+- JavaScript
+- Vite
+- CSS3
+- GSAP
+- ScrollTrigger
+- Lenis
+- Lucide React
+
+## Run Locally
+
+Clone the repository:
+
+```bash
+git clone https://github.com/tanjolidutta04-eng/webloom-studio.git
+```
+
+Navigate into the project:
+
+```bash
+cd webloom-studio
+```
+
+Install dependencies:
 
 ```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-Open the local URL printed by Vite (normally `http://localhost:5173`).
+## Connect With Us
 
-For Windows PowerShell, if the `npm` PowerShell script is blocked by execution policy, use:
+**WEBLOOM — Creative Web Studio**
 
-```powershell
-npm.cmd install
-npm.cmd run dev
-```
+- Email: webloom68@gmail.com
+- Instagram: [@webloom.14](https://www.instagram.com/webloom.14)
+- GitHub: [tanjolidutta04-eng](https://github.com/tanjolidutta04-eng)
 
-## Production build
+---
 
-```bash
-npm run build
-npm run preview
-```
-
-The optimized site is generated in `dist/`. Deploy that folder to a static host such as Netlify, Vercel, Cloudflare Pages or your preferred hosting provider. Configure the host to serve `index.html` as the fallback for client-side routes.
-
-## Customize your brand
-
-### 1. Studio details
-- Update the page title, description and font imports in `index.html`.
-- Replace the sample email `hello@webloom.studio` in `src/App.jsx` with your real contact email.
-- Update social links in the `Footer` and `Contact` components.
-
-### 2. Projects
-Edit `src/data/projects.js`. Each project supports:
-- `slug` — URL segment used at `/work/:slug`
-- `name`, `type`, `year`, `description`, `services`
-- `tone` — `sage`, `silver` or `olive` visual treatment
-
-Replace the abstract CSS artwork in `src/components/ProjectCard.jsx` and the project detail hero with real photography, video or bespoke art direction when assets are ready.
-
-### 3. Colors and typography
-The design tokens are at the top of `src/styles.css` in `:root`. The current palette uses:
-- Background: `#080a09`
-- Panel: `#101411`
-- Main text: `#e7e9e5`
-- Emerald: `#0d7c55`
-- Silver: `#b8c0ba`
-
-### 4. 3D object
-`src/components/EmeraldScene.jsx` contains the Three.js scene. Adjust geometry, physical material properties, lighting and camera position there. The object uses a faceted icosahedron by default to keep the project self-contained and avoid external 3D asset dependencies.
-
-### 5. Motion
-`useMotion()` in `src/App.jsx` sets up Lenis, GSAP reveals, parallax and the horizontal work section. Keep animations purposeful and test on mid-range mobile devices. The project respects `prefers-reduced-motion`.
-
-### 6. Contact form — important before launch
-The included form validates fields and opens the visitor's default email application with a pre-filled enquiry. It does **not** store or send submissions by itself. For a production launch, connect it to a form backend such as Formspree, Basin, a serverless function, or your own API. Add spam protection and a privacy notice appropriate to your jurisdiction.
-
-## Production checklist
-
-- [ ] Replace sample copy and concept projects with approved WebLoom content.
-- [ ] Add real project images/video and descriptive alt text.
-- [ ] Replace email and social URLs.
-- [ ] Connect the contact form to a real submission endpoint.
-- [ ] Add favicon, Open Graph image and social metadata.
-- [ ] Add analytics only with appropriate consent and privacy disclosures.
-- [ ] Test keyboard navigation, contrast, form errors and reduced-motion mode.
-- [ ] Test route refreshes on your chosen hosting provider.
-- [ ] Run `npm run build` and inspect the output before deployment.
-
-## Notes
-
-This is a complete, editable front-end starter rather than a finished agency deployment. Sample project names and case-study text are placeholders. The 3D gem and project artwork are generated in code, so no stock image licensing or external 3D downloads are required.
+<p align="center">
+  <strong>DESIGNED WITH INTENTION. DEVELOPED WITH PURPOSE.</strong>
+  <br/>
+  © WEBLOOM Studio
+</p>
