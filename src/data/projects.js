@@ -1,0 +1,5 @@
+export const projects = [
+  { id: "01", slug: "form-and-field", name: "Form & Field", type: "BRAND / DIGITAL", year: "2025", tone: "sage", description: "A considered digital home for a contemporary objects studio.", services: "Brand direction · Website design · Development", number: "01" },
+  { id: "02", slug: "northline", name: "Northline", type: "DIGITAL EXPERIENCE", year: "2025", tone: "silver", description: "A confident online presence for a new generation of architecture.", services: "Art direction · UX/UI · Development", number: "02" },
+  { id: "03", slug: "still-life", name: "Still Life", type: "IDENTITY / E-COMMERCE", year: "2024", tone: "olive", description: "An editorial commerce experience built around the art of less.", services: "Strategy · Identity · E-commerce", number: "03" }
+];
